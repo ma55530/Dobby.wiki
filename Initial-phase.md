@@ -1,0 +1,1 @@
+Documentation about the initial phase of the project
