@@ -1,8 +1,8 @@
-# # Wiki Navigation
+# Wiki Navigation
 
-# - Getting Started
-#   - [Initial phase](Initial-phase)
-#   - [Routes & Functionality](Routes-&-Functionality)
+- Getting Started
+  - [Initial phase](Initial-phase)
+  - [Routes & Functionality](Routes-&-Functionality)
 
-# - 1st Phase
-#   - [Authentication](Authentication)
+- 1st Phase
+  - [Authentication](Authentication)
