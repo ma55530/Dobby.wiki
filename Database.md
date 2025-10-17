@@ -1,4 +1,4 @@
-This is the comprehensive explanation of our Supabase PostgreSQL database. 
+This is a comprehensive explanation of our Supabase PostgreSQL database. 
 # Users & Profiles
 ```sql
 CREATE TABLE profiles (
