@@ -42,6 +42,8 @@
 
 ## 4. Actors and Their Functional Requirements
 
+## Primary Actors
+
 ### A-1 User (Initiator)
 - Can register, log in, and manage their profile (F-001, F-002)  
 - Can browse, search, and view media details (F-003, F-004)  
@@ -49,6 +51,9 @@
 - Can send recommendations and messages to other users (F-007)  
 - Receives personalized recommendations from the system (F-008)  
 - Uses a responsive and modern interface (F-009)  
+
+
+## Supporting / External Systems (Secondary Actors)
 
 ### A-2 Supabase (System)
 - Serves as the backend database for user data, media preferences, and interactions (F-001, F-002, F-005, F-006)
@@ -66,4 +71,6 @@
 - Communicates with the Dobby Web App to display recommendations (F-008)
 
 ---
-
+<p align="center">
+  <img width="994" height="637" alt="dobby - use case" src="https://github.com/user-attachments/assets/aee67625-7c94-4f18-a59f-763627e08a9b" />
+</p>
