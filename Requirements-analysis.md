@@ -1,51 +1,69 @@
-# Funkcionalni zahtjevi
+# Dobby - Requirements Specification (SRS)
 
-| ID zahtjeva | Opis                                                                                          | Prioritet | Izvor                     | Kriteriji prihvaćanja                                                                                         |
-|-------------|-----------------------------------------------------------------------------------------------|-----------|---------------------------|---------------------------------------------------------------------------------------------------------------|
-| F-001       | Sustav omogućuje korisnicima kreiranje računa pomoću e-mail adrese.                          | Visok     | Zahtjev dionika          | Korisnik se može registrirati e-mailom, primiti e-mail za potvrdu i uspješno se prijaviti.                  |
-| F-002       | Sustav omogućuje oporavak lozinke putem e-maila.                                            | Srednji   | Zahtjev dionika          | Korisnik može zatražiti resetiranje lozinke, primiti poveznicu za resetiranje i uspješno resetirati lozinku. |
-| F-003       | Sustav omogućuje pregled liste dostupnih resursa za katastrofe.                              | Visok     | Postojeći sustav          | Korisnik može vidjeti ažuriranu listu resursa relevantnih za vrstu katastrofe, lokaciju i dostupnost.       |
-| F-004       | Sustav omogućuje korisnicima podnošenje prijave o katastrofi s detaljima lokacije.          | Visok     | Dokument zahtjeva         | Korisnik može podnijeti prijavu s detaljima o vrsti katastrofe, ozbiljnosti i lokaciji te primiti potvrdu.  |
-| F-005       | Sustav šalje obavijesti korisnicima o ažuriranjima u njihovoj blizini.                      | Visok     | Povratne informacije korisnika | Korisnici primaju obavijesti unutar 1 minute od relevantnog ažuriranja za njihovu lokaciju.                 
+## 1. Functional Requirements
 
-# Ostali zahtjevi
+| Requirement ID | Description                                                                                   | Priority | Source                    | Acceptance Criteria                                                                                          |
+|----------------|-----------------------------------------------------------------------------------------------|----------|---------------------------|-------------------------------------------------------------------------------------------------------------|
+| F-001          | The system allows users to register and log in using their email address.                     | High     | Stakeholder Requirement   | The user can register, receive a confirmation email, and successfully log in.                               |
+| F-002          | The system allows users to recover their password via email.                                  | Medium   | Stakeholder Requirement   | The user can request a password reset, receive a reset link, and successfully reset the password.          |
+| F-003          | The system allows browsing and searching for movies and TV shows.                              | High     | Stakeholder Requirement   | The user can search media content and view metadata (title, poster, genre, rating).                        |
+| F-004          | The system displays detailed media content information via the TMDB API.                       | High     | External API              | Media details are correctly displayed with all relevant information.                                        |
+| F-005          | The system allows users to add media to favorites and watchlist.                               | High     | Stakeholder Requirement   | The user can add or remove content from favorites/watchlist, and the change is synchronized with the backend. |
+| F-006          | The system allows users to rate and review movies/TV shows.                                     | High     | Stakeholder Requirement   | The user can submit ratings and reviews, which are stored in Supabase.                                      |
+| F-007          | The system allows sending recommendations and messages to other users.                         | Medium   | Stakeholder Requirement   | Messages and recommendations are successfully sent and visible to recipients in their feed.                 |
+| F-008          | The system generates personalized recommendations based on user history and similarity with other users. | High     | Stakeholder / Backend     | Recommendations are generated and displayed in the user interface in real time.                             |
+| F-009          | The system provides a modern and responsive UI suitable for both mobile and desktop devices.  | High     | Design Requirement        | The interface is responsive, functional, and visually aligned with Tailwind CSS and shadcn/ui specifications. |
 
-Nefunkcionalni zahtjevi i zahtjevi domene primjene dopunjuju funkcionalne zahtjeve.
-Oni opisuju kako se sustav treba ponašati i koja ograničenja treba poštivati
-(performanse, korisničko iskustvo, pouzdanost, standardi kvalitete, sigurnost...). Primjeri
-takvih zahtjeva u Vašem projektu mogu biti: podržani jezici korisničkog sučelja,
-vrijeme odziva, najveći mogući podržani broj korisnika, podržane web/mobilne platforme,
-razina zaštite (protokoli komunikacije, kriptiranje...) ... Svaki takav zahtjev potrebno
-je navesti u jednoj ili dvije rečenice.
+---
 
-Zahtjeve možete grupirati odgovarajućim numeriranjem npr:
-## Zahtjevi za održavanje
+## 2. Non-Functional Requirements
 
-| ID zahtjeva | Opis                                                                                                                                            | Prioritet |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
-| NF-3.1      | Sustav treba biti oblikovan tako da omogućuje jednostavno održavanje.                                                                           | Visok     |
-| NF-3.1.7    | Sustav treba imati dovoljnu dokumentaciju.                                                                                                     | Visok     |
-| NF-3.1.7.1  | Kôd sustava treba biti dokumentiran prema "Code Conventions for the Java Programming Language" dostupnim na [Oracle](https://www.oracle.com/java/technologies/cc-java-programming-language.html). | Visok     |
-| NF-3.1.7.2  | Sustav treba biti opisan putem dokumenta oblikovanja /SRS/.                                                                                  | Visok     |
-| NF-3.1.7.3  | Sustav treba biti popraćen "Priručnikom za rad" koji opisuje pravilnu upotrebu sustava.                                                        | Visok     |
-| NF-3.1.7.4  | Sustav treba imati "Plan implementacije" za pravilno postavljanje sustava.                                                                      | Visok     |
+| Requirement ID | Description                                                                                             | Priority |
+|----------------|---------------------------------------------------------------------------------------------------------|----------|
+| NF-001         | The system must ensure secure authentication and data encryption through Supabase.                     | High     |
+| NF-002         | Recommendation response time must not exceed 2 seconds per user request.                                | High     |
+| NF-003         | The system must support at least 10,000 concurrent users.                                              | High     |
+| NF-004         | The system must be designed to allow easy maintenance and scalable modular architecture.              | High     |
+| NF-005         | The interface must be responsive and accessible on all modern web browsers and mobile devices.        | High     |
+| NF-006         | The system must have documented backend and frontend code and provide appropriate manuals for users and administrators. | High     |
 
+---
 
+## 3. Stakeholders
 
-# Dionici
-Navesti dionike koji imaju interes u ovom sustavu ili su nositelji odgovornosti. To su prije svega korisnici, ali i administratori sustava, naručitelji, razvojni tim. Navesti aktore koji izravno koriste ili komuniciraju sa sustavom. Oni mogu imati inicijatorsku ulogu, tj. započinju određene procese u sustavu ili samo sudioničku ulogu, tj. obavljaju određeni posao. Za svakog aktora navesti funkcionalne zahtjeve koji se na njega odnose.
+| Stakeholder        | Role / Interest                                                                                   |
+|-------------------|--------------------------------------------------------------------------------------------------|
+| User              | End user of the system; initiates registration, browsing, rating, and recommendations.          |
+| Administrator     | Manages users and content, supervises the system, and maintains the backend.                     |
+| Development Team  | Responsible for development and maintenance of frontend, backend, and recommendation microservice. |
+| Client / Stakeholder | Provides project requirements and guidelines, monitors development and system functionality.    |
 
-Dionik 1
-Dionik 2
-...
-Aktori i njihovi funkcionalni zahtjevi:
+---
 
-A-1 Aktor 1 (inicijator) može:
-funkcionalnost 1 funkcionalnost 2 F-022; F-007.3
+## 4. Actors and Their Functional Requirements
 
-podfunkcionalnost 1 podfunkcionalnost 2 funkcionalnost 3
+### A-1 User (Initiator)
+- Can register, log in, and manage their profile (F-001, F-002)  
+- Can browse, search, and view media details (F-003, F-004)  
+- Can add content to favorites/watchlist and rate media (F-005, F-006)  
+- Can send recommendations and messages to other users (F-007)  
+- Receives personalized recommendations from the system (F-008)  
+- Uses a responsive and modern interface (F-009)  
 
-A-2 Aktor 2 (sudionik) može:
-funkcionalnost 1 funkcionalnost 2
+### A-2 Supabase (System)
+- Serves as the backend database for user data, media preferences, and interactions (F-001, F-002, F-005, F-006)
+- Stores user profiles, favorites/watchlists, ratings, and messages (F-003, F-004, F-007)
+- Ensures secure authentication and data retrieval for the Dobby Web App (F-001, F-002) 
 
-> * numerirane zahtjeve upotrijebiti pri razradi obrazaca uporabe i ispitivanju 
+### A-3 TMDB API (External System)
+- Provides media information including movies, series, and related details (F-003, F-004)
+- Supplies metadata required for browsing, searching, and viewing media (F-003, F-004)
+- Acts as the authoritative source for media content displayed to users (F-003, F-004)
+
+### A-4 DobbySense (Recommendation Engine)
+- Generates personalized media recommendations for users (F-008)
+- Analyzes user behavior, ratings, and preferences to suggest relevant content (F-008)
+- Communicates with the Dobby Web App to display recommendations (F-008)
+
+---
+
