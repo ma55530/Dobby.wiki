@@ -1,4 +1,4 @@
-# Dobby - Requirements Specification (SRS)
+# Dobby - Requirements Analysis
 
 ## 1. Functional Requirements
 
