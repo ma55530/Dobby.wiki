@@ -12,5 +12,5 @@
   - [Database](Database)
   - [System Requirements Specification](System Requirements Specification)
 
--2nd Phase
+- 2nd Phase
   - [DobbySense](DobbySense)
