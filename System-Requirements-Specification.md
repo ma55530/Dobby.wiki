@@ -1,11 +1,14 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Dobby - System Requirements Specification (Use Case Model)</h1>
+<!--StartFragment--><html><head></head><body><h1>Dobby - System Requirements Specification</h1>
 <h2>1. Use Case Overview</h2>
 <p>This section presents the main use cases derived from the functional requirements.<br>
 The diagrams and descriptions outline how users and external systems interact with the Dobby system.</p>
 <hr>
-<h2>2. High-Level Use Case Diagram of the Entire System</h2>
+
+<h2>2. Use Case Diagrams</h2>
+
+<h3>1. High-Level Use Case Diagram of the Entire System</h3>
 <p><strong>Purpose:</strong><br>
 Illustrates the main functionalities from the perspective of end users and supporting systems.</p>
 <p><strong>Main Actors:</strong></p>
@@ -53,13 +56,44 @@ Illustrates the main functionalities from the perspective of end users and suppo
 <p>Maintain and Monitor System</p>
 </li>
 </ul>
-<p><em>(UML Diagram Placeholder – "High-Level Use Case Diagram")</em></p>
-<hr>
-<h2>3. Use Case Diagrams by Key Feature</h2>
+<p><em>(UML Diagram Placeholder – "High-Level Use Case Diagram")</em></p>  
 
+---
 
+<h3>2. Use Case Diagram for Key Features</h3>
+<ul>
+<li>More detailed diagrams related to specific features, such as user login processes, data management, or transaction handling.</li>
+<li>In the early phases of the project, it is important to clearly define the core functionalities of the system; this allows for more precise development planning and breaking down functionalities into smaller tasks.</li>
+</ul>  
 
-## UC-01 – User Registration and Login
+---
+
+<h3>3. Use Case Diagram for User Roles</h3>
+<ul>
+<li>Identifies the main user actors and their interactions with the system.</li>
+<li>Defines different types of users and the functionalities they require.</li>
+<li>Provides a better understanding of priorities and specific needs of different user groups.</li>
+</ul>  
+
+---
+
+<h3>4. Use Case Diagram for Core Business Processes</h3>
+<ul>
+<li>Shows how the system supports the core business processes of the organization.</li>
+</ul>
+
+---
+
+<h3>5. Use Case Diagram for Critical Systems and Integrations</h3>
+<ul>
+<li>Illustrates the interactions of the system with external systems or integrations.</li>
+</ul>
+
+---
+
+<h2>3. Use Cases Description</h2>
+
+<h3>UC-01 – User Registration and Login</h3>
 
 **Main Actor:** User  
 **Goal:** To register a new account and log into the Dobby system.  
@@ -78,11 +112,11 @@ Illustrates the main functionalities from the perspective of end users and suppo
 
 * Invalid email → system displays an error and prompts re-entry.
 * Email already registered → user is prompted to log in instead.
-* Supabase connection failure → system retries the request or shows an error message.
+* Supabase connection failure → system retries the request or shows an error message.  
 
 ---
 
-## UC-02 – Account Access Issues (Google OAuth)**  
+<h3>UC-02 – Account Access Issues (Google OAuth)</h3>
 
 **Main Actor:** User  
 **Goal:** To regain access to the Dobby system using Google account recovery.  
@@ -101,7 +135,7 @@ Illustrates the main functionalities from the perspective of end users and suppo
 
 ---
 
-## UC-03 – Browse and Search Media
+<h3>UC-03 – Browse and Search Media</h3>
 
 **Main Actor:** User  
 **Goal:** To browse and search movies or TV shows in the system.  
@@ -119,11 +153,11 @@ Illustrates the main functionalities from the perspective of end users and suppo
 **Alternative Scenarios:**
 
 * TMDB API unavailable → cached or default content is displayed.
-* No results found → “No matches found” message displayed.
+* No results found → “No matches found” message displayed.  
 
 ---
 
-## UC-04 – Manage Favorites and Watchlist
+<h3>UC-04 – Manage Favorites and Watchlist</h3>
 
 **Main Actor:** User  
 **Goal:** To add or remove media items from favorites or watchlist.  
@@ -141,11 +175,11 @@ Illustrates the main functionalities from the perspective of end users and suppo
 **Alternative Scenarios:**
 
 * No internet connection → action is queued for later synchronization.
-* Database error → system shows an error and keeps previous state.
+* Database error → system shows an error and keeps previous state.  
 
 ---
 
-## UC-05 – Rate and Review Media
+<h3>UC-05 – Rate and Review Media</h3>
 
 **Main Actor:** User  
 **Goal:** To submit a rating and optional review for a selected movie or show.  
@@ -163,11 +197,11 @@ Illustrates the main functionalities from the perspective of end users and suppo
 **Alternative Scenarios:**
 
 * Invalid input → system requests correction.
-* Database error → user notified and prompted to retry.
+* Database error → user notified and prompted to retry.  
 
 ---
 
-## UC-06 – Send Recommendations and Messages
+<h3>UC-06 – Send Recommendations and Messages</h3>
 
 **Main Actor:** User  
 **Goal:** To send a recommendation or message to another user.  
@@ -176,8 +210,8 @@ Illustrates the main functionalities from the perspective of end users and suppo
 
 **Main Flow:**
 
-1. The user opens another user’s profile. (*F-007*)
-2. The user composes a message or selects a movie to recommend.
+1. The user opens the media details page or direct messages with another user. (*F-007*)
+2. The user composes a message and selects a movie/show to recommend.
 3. The system stores and sends the message via Supabase. (*F-007*)
 4. The recipient receives a notification and sees the message in their feed.
 5. The sender’s history is updated.
@@ -189,7 +223,7 @@ Illustrates the main functionalities from the perspective of end users and suppo
 
 ---
 
-## UC-07 – Generate Personalized Recommendations
+<h3>UC-07 – Generate Personalized Recommendations</h3>
 
 **Main Actor:** User  
 **Goal:** To receive personalized movie and TV show recommendations.  
@@ -211,12 +245,6 @@ Illustrates the main functionalities from the perspective of end users and suppo
 
 ---
 
-## UC-08 – Responsive User Interface
-
-**Main Actor:** User  
-**Goal:** To interact  
-
-<hr>
 <h2>4. Use Case Diagrams by Actor Role</h2>
 
 Actor | Main Use Cases
