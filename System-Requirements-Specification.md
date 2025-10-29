@@ -82,6 +82,25 @@ Illustrates the main functionalities from the perspective of end users and suppo
 
 ---
 
+## UC-02 – Account Access Issues (Google OAuth)**  
+
+**Main Actor:** User  
+**Goal:** To regain access to the Dobby system using Google account recovery.  
+**Participants:** User, Google OAuth Service  
+**Precondition:** User has an existing Google account linked to Dobby.  
+
+**Main Flow:**  
+1. The user selects “Sign in with Google”. (*F-002*)  
+2. If authentication fails, the system shows an error message.  
+3. The user follows Google’s account recovery process (outside the app).  
+4. After successful recovery, the user retries login via “Continue with Google”.  
+
+**Alternative Scenarios:**  
+- User’s Google account disabled → Dobby access denied.  
+- OAuth token expired → system requests re-authentication.  
+
+---
+
 ## UC-03 – Browse and Search Media
 
 **Main Actor:** User  
