@@ -5,11 +5,11 @@
 | `/` | **Landing page / Home** | Visually appealing home page, links to login/register, home feed |
 | `/login` | **Login page** | Email/password login (Supabase Auth), link to `/register` |
 | `/register` | **Registration page** | Create user account, form validation |
-| `/movies` | **Browse all movies** | List all movies, filters by genre/year/rating etc., add to watchlist or rate movies |
+| `/movies` | **Browse all movies** | List all movies, filters by genre/year/rating etc., add to watchlist |
 | `/movies/[id]` | **Movie details page** | Display movie details (poster, description, trailer, ratings), add to watchlist, rate, recommend similar |
 | `/moviesForYou` | **Personalized recommendations** | Display recommended movies for the user (Python recommendation API) |
-| `/shows` | **Browse all movies** | List all movies, filters by genre/year/rating, add to watchlist or rate movies |
-| `/shows/[id]` | **Movie details page** | Display show details (poster, description, trailer, ratings), add to watchlist, rate, recommend similar |
+| `/shows` | **Browse all shows** | List all shows, filters by genre/year/rating, add to watchlist |
+| `/shows/[id]` | **Show details page** | Display show details (poster, description, trailer, ratings), add to watchlist, rate, recommend similar |
 | `/showsForYou` | **Personalized recommendations** | Display recommended shows for the user (Python recommendation API) |
 | `/chat` | **Main chat page** | List of all user conversations, start new conversation, search users |
 | `/chat/[conversationId]` | **Conversation page** | Display messages, send new messages in real-time, show participants, timestamps |
