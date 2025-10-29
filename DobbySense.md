@@ -1,5 +1,3 @@
-# Matrix Factorization Movie Recommender — PyTorch & Vertex AI Ready
-
 ## Overview
 
 This system performs collaborative filtering through learned user and movie embeddings, predicting movie ratings and exporting embeddings to Supabase for downstream inference. It handles datasets exceeding 23 million ratings, supports GPU acceleration, and is packaged for cloud deployment with Docker.
