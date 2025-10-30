@@ -77,7 +77,3 @@
 - Analyzes user behavior, ratings, and preferences to suggest relevant content (F-008)
 - Communicates with the Dobby Web App to display recommendations (F-008)
 
----
-<p align="center">
-  <img width="994" height="637" alt="dobby - use case" src="https://github.com/user-attachments/assets/aee67625-7c94-4f18-a59f-763627e08a9b" />
-</p>
