@@ -3,9 +3,8 @@
 - Getting Started
   - [Welcome](Home)
   - [Initial phase](Initial-phase)
+  - [Requirements analysis](Requirements-analysis) 
   - [Routes & Functionality](Routes-&-Functionality)
-  - [Requirements analysis](Requirements-analysis)
-
 
 - 1st Phase
   - [Authentication](Authentication)
