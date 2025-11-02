@@ -32,13 +32,7 @@ Illustrates the main functionalities from the perspective of end users and suppo
 <p><strong>Main Use Cases:</strong></p>
 <ul>
 <li>
-<p>Register and Log In</p>
-</li>
-<li>
 <p>Browse and Search Media</p>
-</li>
-<li>
-<p>View Media Details</p>
 </li>
 <li>
 <p>Manage Favorites and Watchlist</p>
@@ -47,49 +41,62 @@ Illustrates the main functionalities from the perspective of end users and suppo
 <p>Rate and Review Media</p>
 </li>
 <li>
-<p>Send Recommendations and Messages</p>
-</li>
-<li>
 <p>Receive Personalized Recommendations</p>
 </li>
 <li>
 <p>Maintain and Monitor System</p>
 </li>
 </ul>
-![High-Level Use Case Diagram](High level use case.svg)
+<br>
+<img width="678" height="505" alt="High_level_use_case" src="https://github.com/user-attachments/assets/e83a1a71-5d63-45dd-b5c5-bb64a0d2c085" />
 
 ---
 
-<h3>2. Use Case Diagram for Key Features</h3>
-<ul>
-<li>More detailed diagrams related to specific features, such as user login processes, data management, or transaction handling.</li>
-<li>In the early phases of the project, it is important to clearly define the core functionalities of the system; this allows for more precise development planning and breaking down functionalities into smaller tasks.</li>
-</ul>  
+## 2. Use Case Diagrams for Key Features
+These diagrams illustrate the main functional areas of the Dobby system in more detail.
+
+### 2.1 Authentication & User Management
+<p align="center"> 
+<img width="702" height="369" alt="UC010203usecase" src="https://github.com/user-attachments/assets/f2a64c2b-fa63-4d7d-91f4-43ea3b46fca6" />
+</p>
+
+**Description:**  
+This diagram shows user authentication and account management features. Users can register, log in via Google OAuth, recover accounts, and edit their profiles. Interactions with Supabase and Google OAuth are depicted.
 
 ---
 
-<h3>3. Use Case Diagram for User Roles</h3>
-<ul>
-<li>Identifies the main user actors and their interactions with the system.</li>
-<li>Defines different types of users and the functionalities they require.</li>
-<li>Provides a better understanding of priorities and specific needs of different user groups.</li>
-</ul>  
+### 2.2 Media Discovery 
+<p align="center">  
+<img width="425" height="502" alt="UC0405usecase" src="https://github.com/user-attachments/assets/234e6f0a-6387-40d1-b24a-c00e45291a36" />
+</p>
+
+**Description:**  
+Illustrates media browsing, searching, filtering, viewing details, managing favorites and watchlists, and submitting ratings or reviews. Shows integration with TMDB API and Supabase for data persistence.
 
 ---
 
-<h3>4. Use Case Diagram for Core Business Processes</h3>
-<ul>
-<li>Shows how the system supports the core business processes of the organization.</li>
-</ul>
+### 2.3 Interaction & Engagement
+<p align="center">  
+<img width="844" height="384" alt="UC060708usecase" src="https://github.com/user-attachments/assets/965b6b78-4a98-43b3-b705-f6587d06ac5a" />
+</p>
+
+**Description:**  
+Describes how users engage with content and express their personal preferences. Users can rate media, write reviews of arbitrary length, add media to their favorites, create custom lists, and control who can view or access these lists.
 
 ---
 
-<h3>5. Use Case Diagram for Critical Systems and Integrations</h3>
-<ul>
-<li>Illustrates the interactions of the system with external systems or integrations.</li>
-</ul>
+### 2.4 Social activity & Recommendations
+<p align="center">  
+<img width="1116" height="386" alt="UC09101112usecase" src="https://github.com/user-attachments/assets/cd0538de-c10e-4f68-8067-a928c6b3e394" />
+</p>
+
+**Description:**  
+Focuses on social interactions and personalized recommendations. Users can follow others, view activity feeds, send messages or recommendations, receive notifications, and get content suggestions via the DobbySense engine.
+
+ 
 
 ---
+
 
 <h2>3. Use Cases Description</h2>
 
@@ -371,20 +378,65 @@ Illustrates the main functionalities from the perspective of end users and suppo
 ---
 
 
-<h2>4. Use Case Diagrams by Actor Role</h2>
+<h2>4. Sequence Diagrams</h2>
 
-Actor | Main Use Cases
--- | --
-User | Edit Profile, Advanced Search, Create Lists, Follow Users, View Feed, Notifications
-Administrator | Manage Users, Moderate Content
-Supabase | Authentication, Data Storage, Security
-TMDB API | Provide Media Data
-DobbySense | Generate Personalized Recommendations
+### 4.1 User Registration and Login
+<p align="center">  
+<img width="636" height="482" alt="UC01sequence" src="https://github.com/user-attachments/assets/1e30d40d-c54d-4a63-ab5d-1124e48c468a" />
+</p>
+
+**Description:**  
+Shows the interaction between the User, Google OAuth, and Supabase during the registration or login process. Highlights authentication flow, account creation/retrieval, and error handling scenarios.
+
+---
+
+### 4.2 Browse and Search Media
+<p align="center">  
+<img width="559" height="455" alt="UC04sequence" src="https://github.com/user-attachments/assets/5c754632-69ac-456e-b127-5c0c624979e2" />
+</p>
+
+**Description:**  
+Illustrates how the User interacts with the Dobby Web App and the TMDB API to browse or search for media. Includes fetching metadata, applying filters, and displaying search results.
+
+---
+
+### 4.3 Send Recommendations and Messages
+<p align="center">  
+<img width="847" height="497" alt="UC09sequence" src="https://github.com/user-attachments/assets/b553fccf-475f-4208-9c8f-757972ac8681" />
+</p>
+
+**Description:**  
+Depicts the flow of sending a recommendation or message from one user to another. Shows how the message is stored in Supabase and how notifications are triggered for the recipient.
+
+---
+
+### 4.4 Generate Personalized Recommendations
+<p align="center"> 
+<img width="948" height="495" alt="UC11sequence" src="https://github.com/user-attachments/assets/3b1c9cce-746e-4752-9a5d-5a092b1663e3" />
+</p>
+
+**Description:**  
+Shows the interaction between the User, Supabase, and the DobbySense Engine to generate personalized movie and TV show recommendations. Highlights retrieval of user history, similarity computation, and display of ranked recommendations.
 
 
 <hr>
-<h2>8. Summary</h2>
-<p>This SRS defines the use cases, diagrams, and functional coverage of the Dobby full-stack system.<br>
-It connects high-level requirements to concrete interactions between users, backend services, and external APIs, ensuring a complete and traceable specification.</p></body></html><!--EndFragment-->
+<h2>5. Key Functionality Coverage in Use Cases</h2>
+
+| Use Case ID | Use Case Name                             | Functional Requirements Covered |
+|-------------|------------------------------------------|--------------------------------|
+| UC-01       | User Registration and Login              | F-001                          |
+| UC-02       | Account Access Issues (Google OAuth)     | F-002                          |
+| UC-03       | Edit User Profile                         | F-003                          |
+| UC-04       | Browse and Search Media                   | F-004, F-005                   |
+| UC-05       | Advanced Search and Filtering             | F-006                          |
+| UC-06       | Manage Favorites and Watchlist            | F-007                          |
+| UC-07       | Rate and Review Media                     | F-009                          |
+| UC-08       | Create and Share Custom Lists             | F-010                          |
+| UC-09       | Send Recommendations and Messages         | F-012                          |
+| UC-10       | Follow Users and View Activity Feed       | F-011, F-013                   |
+| UC-11       | Generate Personalized Recommendations     | F-008                          |
+| UC-12       | Notifications                             | F-015                          |
+| UC-13       | Admin Moderation                           | F-016                          |
+
 </body>
 </html>
