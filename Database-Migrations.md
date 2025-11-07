@@ -1,6 +1,6 @@
 ## Database Version Control with Supabase
 
-To have a successful project, we need a good **database version control and migrations system**. We chose to use the built-in Supabase migration system, which works off **pure SQL syntax**.
+To have a successful project, we need a good **database version control and migrations system**. We chose to use the built-in Supabase migration system, which works off **pure SQL syntax**, unlike some popular ORMs.
 
 ### Motivation
 
