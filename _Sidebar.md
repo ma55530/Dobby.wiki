@@ -9,6 +9,7 @@
 - 1st Phase
   - [Authentication](Authentication)
   - [Database](Database)
+  - [Database Migrations](Database-Migrations)
   - [System Requirements Specification](System-Requirements-Specification)
 
 - 2nd Phase
