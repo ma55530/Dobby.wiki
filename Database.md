@@ -1,4 +1,8 @@
 This is a comprehensive explanation of our Supabase PostgreSQL database. 
+
+# ER Model
+![er-model-png](https://raw.githubusercontent.com/ma55530/Dobby/main/assets/er-model.png)
+
 # Users & Profiles
 ```sql
 CREATE TABLE profiles (
