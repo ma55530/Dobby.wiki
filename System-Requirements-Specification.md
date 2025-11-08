@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Dobby - System Requirements Specification</h1>
 <h2>1. Use Case Overview</h2>
 <p>This section presents the main use cases derived from the functional requirements.<br>
 The diagrams and descriptions outline how users and external systems interact with the Dobby system.</p>
