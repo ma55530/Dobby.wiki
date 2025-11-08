@@ -1,6 +1,7 @@
 # Wiki Navigation
 
 - Getting Started
+  - [Project Description](Project Description)
   - [Welcome](Home)
   - [Initial phase](Initial-phase)
   - [Requirements analysis](Requirements-analysis) 
