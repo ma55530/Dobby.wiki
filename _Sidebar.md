@@ -2,15 +2,15 @@
 
 - Getting Started
   - [Project Description](Project-Description)
-  - [Initial phase](Initial-phase)
   - [Requirements analysis](Requirements-analysis) 
   - [Routes & Functionality](Routes-&-Functionality)
+  - [Initial phase](Initial-phase)
 
 - 1st Phase
+  - [System Requirements Specification](System-Requirements-Specification)
   - [Authentication](Authentication)
   - [Database](Database)
   - [Database Migrations](Database-Migrations)
-  - [System Requirements Specification](System-Requirements-Specification)
 
 - 2nd Phase
   - [DobbySense](DobbySense)
