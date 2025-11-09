@@ -1,7 +1,7 @@
 # Wiki Navigation
 
 - Getting Started
-  - [Project-Description](Project-Description)
+  - [Project Description](Project-Description)
   - [Initial phase](Initial-phase)
   - [Requirements analysis](Requirements-analysis) 
   - [Routes & Functionality](Routes-&-Functionality)
