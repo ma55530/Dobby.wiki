@@ -14,4 +14,4 @@
 
 - 2nd Phase
   - [DobbySense](DobbySense)
-  - [For You - Recommendations](For-You-Recommendations)
+  - [For You — Recommendations](https://github.com/ma55530/Dobby/wiki/For-You-%E2%80%94-Recommendations)
