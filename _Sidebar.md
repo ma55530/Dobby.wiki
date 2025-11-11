@@ -7,7 +7,7 @@
 
 - 1st Phase
   - [System Requirements Specification](System-Requirements-Specification)
-  - [Authentication](Initial-Phase-&-Authentication)
+  - [Initial Phase & Authentication](Initial-Phase-&-Authentication)
   - [Database](Database)
   - [Database Migrations](Database-Migrations)
 
