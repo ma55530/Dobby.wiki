@@ -3,8 +3,8 @@
 - Getting Started
   - [Project Description](Project-Description)
   - [Requirements analysis](Requirements-analysis) 
-  - [Routes & Functionality](Routes-&-Functionality)
   - [System Requirements Specification](System-Requirements-Specification)
+  - [Routes & Functionality](Routes-&-Functionality)
 
 - 1st Phase
   - [System Architecture and Design](System-Architecture-and-Design)
