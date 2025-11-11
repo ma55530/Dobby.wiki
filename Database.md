@@ -59,7 +59,7 @@ Used for chat or messaging features.
 Stores conversation (channel) metadata tied to Stream Chat.
 Each conversation has a unique channel ID and creation timestamp.
 
-###Stream Conversation Participants table
+### Stream Conversation Participants table
 
 Joins users to conversations.
 Defines who participates in each chat channel.
