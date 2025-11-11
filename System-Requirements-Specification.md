@@ -47,8 +47,8 @@ Illustrates the main functionalities from the perspective of end users and suppo
 </li>
 </ul>
 <br>
-<div align="center">
-  <img width="678" height=auto alt="High_level_use_case_Dobby" src="https://github.com/user-attachments/assets/45d3b911-f841-4f89-be06-a51a387f3c83" />
+<div align="center">  
+  <img width="579" height=auto alt="dobby-high-level-use-case" src="https://github.com/user-attachments/assets/e8158a35-89d2-4723-b0d7-6014223bafc6" />
 </div>
 
 ---
