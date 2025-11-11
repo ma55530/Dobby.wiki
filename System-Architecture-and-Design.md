@@ -153,3 +153,227 @@ Within the FastAPI microservice, the **Model–View–Controller (MVC)** pattern
 ![dobby architecture](https://github.com/user-attachments/assets/4b99e438-a576-4ca5-93a9-2eec58211e74)
 
 
+
+# Database
+
+This project uses **Supabase PostgreSQL** as the main database solution.  
+Supabase provides authentication, row-level security, and a hosted PostgreSQL instance, which perfectly integrates with the Next.js frontend and FastAPI microservice.  
+The database is normalized and designed to support user management, movie and show data caching, ratings, watchlists, and social interactions.
+
+---
+
+## ER Model
+
+The entity–relationship model defines seven main entities: `profiles`, `movies`, `shows`, `ratings`, `watchlists`, `watchlist_items`, and `follows`.
+
+**ER Diagram:**  
+*(Insert your ER diagram image here)*
+
+---
+
+## Table Descriptions
+
+### **profiles**
+| Attribute    | Data Type                           | Description                              |
+|--------------|------------------------------------|------------------------------------------|
+| id           | UUID (PK, FK → auth.users.id)      | Unique identifier referencing Supabase Auth user |
+| username     | TEXT                               | Unique username of the user              |
+| email        | TEXT                               | User’s email address                     |
+| age          | INT                                | User’s age (must be ≥ 0)                |
+| avatar_url   | TEXT                               | URL to user’s avatar stored in Supabase Storage |
+| bio          | TEXT                               | Short user biography                     |
+| theme        | TEXT                               | UI theme preference (“light” or “dark”) |
+| created_at   | TIMESTAMPTZ                        | Timestamp when profile was created       |
+| updated_at   | TIMESTAMPTZ                        | Timestamp when profile was last updated  |
+
+---
+
+### **movies**
+| Attribute        | Data Type           | Description                       |
+|-----------------|-------------------|-----------------------------------|
+| id              | BIGSERIAL (PK)     | Unique identifier for the movie   |
+| tmdb_id         | INTEGER (UNIQUE)   | TMDB movie identifier             |
+| title           | TEXT               | Movie title                       |
+| genre           | TEXT[]             | List of genres                    |
+| poster_url      | TEXT               | URL to movie poster               |
+| release_date    | DATE               | Movie release date                |
+| rating_average  | NUMERIC(3,1)       | Average rating                    |
+| last_fetched    | TIMESTAMPTZ        | Timestamp of last TMDB fetch      |
+
+---
+
+### **shows**
+| Attribute        | Data Type           | Description                       |
+|-----------------|-------------------|-----------------------------------|
+| id              | BIGSERIAL (PK)     | Unique identifier for the show    |
+| tmdb_id         | INTEGER (UNIQUE)   | TMDB show identifier              |
+| title           | TEXT               | Show title                        |
+| genre           | TEXT[]             | List of genres                    |
+| poster_url      | TEXT               | URL to show poster                |
+| first_air_date  | DATE               | First air date                    |
+| rating_average  | NUMERIC(3,1)       | Average rating                    |
+| last_fetched    | TIMESTAMPTZ        | Timestamp of last TMDB fetch      |
+
+---
+
+### **ratings**
+| Attribute    | Data Type                 | Description                                |
+|-------------|--------------------------|--------------------------------------------|
+| id          | BIGSERIAL (PK)            | Unique rating identifier                   |
+| user_id     | UUID (FK → profiles.id)   | User who gave the rating                   |
+| movie_id    | BIGINT (FK → movies.id, nullable) | Rated movie (nullable)              |
+| show_id     | BIGINT (FK → shows.id, nullable) | Rated show (nullable)                |
+| rating      | INTEGER                   | Rating value (1–10)                        |
+| review      | TEXT                      | Optional user review                        |
+| created_at  | TIMESTAMPTZ               | Rating creation timestamp                   |
+| updated_at  | TIMESTAMPTZ               | Last update timestamp                        |
+
+**Constraints:**
+- Each user can rate a specific movie or show only once.  
+- Only **one** of `(movie_id, show_id)` can be non-null.
+
+---
+
+### **watchlists**
+| Attribute    | Data Type                 | Description                    |
+|-------------|--------------------------|--------------------------------|
+| id          | BIGSERIAL (PK)            | Unique watchlist identifier    |
+| user_id     | UUID (FK → profiles.id)   | Owner of the watchlist         |
+| name        | TEXT                      | Watchlist name                 |
+| created_at  | TIMESTAMPTZ               | Creation timestamp             |
+
+**Constraint:**  
+- Each user can have multiple watchlists, but names must be unique per user.
+
+---
+
+### **watchlist_items**
+| Attribute       | Data Type                      | Description                       |
+|----------------|--------------------------------|-----------------------------------|
+| id             | BIGSERIAL (PK)                  | Unique identifier                 |
+| watchlist_id   | BIGINT (FK → watchlists.id)     | Related watchlist                 |
+| movie_id       | BIGINT (FK → movies.id, nullable)| Linked movie                     |
+| show_id        | BIGINT (FK → shows.id, nullable)| Linked show                       |
+| added_at       | TIMESTAMPTZ                     | Time of adding item               |
+
+**Constraint:**  
+- Each watchlist item refers to either a movie or a show, not both.
+
+---
+
+### **follows**
+| Attribute      | Data Type                  | Description                    |
+|----------------|----------------------------|--------------------------------|
+| follower_id    | UUID (FK → profiles.id)     | User who follows               |
+| following_id   | UUID (FK → profiles.id)     | User being followed            |
+| followed_at    | TIMESTAMPTZ                 | Timestamp of following         |
+
+**Primary Key:** `(follower_id, following_id)`  
+**Constraint:**  
+- Users cannot follow themselves.
+
+---
+
+## Indexes
+
+| Index Name            | Table       | Columns           |
+|-----------------------|------------|-----------------|
+| idx_profiles_username | profiles   | username         |
+| idx_movies_title      | movies     | title            |
+| idx_shows_title       | shows      | title            |
+| idx_follows_follower  | follows    | follower_id      |
+| idx_follows_following | follows    | following_id     |
+
+---
+
+## Security (RLS Policies)
+
+Row Level Security (RLS) is enabled on all user-related tables to protect private data and ensure client-side safety in Supabase.
+
+
+
+
+# Class Diagram
+
+---
+
+### 1.1 Generic Functionality
+
+Classes related to the core functionality (e.g., users, movies, shows, ratings, watchlists, follows):
+
+**Classes with Attributes and Methods:**
+
+- **Profile**
+  - **Attributes:** id, username, email, age, avatar_url, bio, theme
+  - **Methods:** getProfile() (public), updateProfile() (public)
+- **Movie**
+  - **Attributes:** id, tmdb_id, title, genre, poster_url, release_date, rating_average
+  - **Methods:** fetchMovieData() (public)
+- **Show**
+  - **Attributes:** id, tmdb_id, title, genre, poster_url, first_air_date, rating_average
+  - **Methods:** fetchShowData() (public)
+- **Rating**
+  - **Attributes:** id, user_id, movie_id, show_id, rating, review
+  - **Methods:** addRating() (public), updateRating() (public)
+- **Watchlist**
+  - **Attributes:** id, user_id, name
+  - **Methods:** createWatchlist() (public), deleteWatchlist() (public)
+- **WatchlistItem**
+  - **Attributes:** id, watchlist_id, movie_id, show_id, added_at
+  - **Methods:** addItem() (public), removeItem() (public)
+- **Follow**
+  - **Attributes:** follower_id, following_id, followed_at
+  - **Methods:** followUser() (public), unfollowUser() (public)
+
+**Relationships:**
+
+- `Profile` 1 --- * `Rating`
+- `Profile` 1 --- * `Watchlist`
+- `Watchlist` 1 --- * `WatchlistItem`
+- `Movie` 1 --- * `Rating`
+- `Show` 1 --- * `Rating`
+- `Profile` * --- * `Profile` (`Follow`)
+
+
+---
+
+## 2. Dynamic Behavior of the Application
+
+### 2.1 UML State Diagram
+
+**Selected Object:** `Rating`
+
+**States:**
+
+- Created
+- Published
+- Updated
+- Deleted
+
+**Events and Transitions:**
+
+- **Created → Published:** user submits a rating
+- **Published → Updated:** user edits rating or review
+- **Updated → Deleted:** user deletes rating
+- **Published → Deleted:** user deletes rating without updates
+
+> This diagram illustrates how user ratings evolve over time, and how the system tracks their state.
+
+---
+
+### 2.2 UML Activity Diagram
+
+**Process:** Adding a Movie to a Watchlist
+
+**Activities:**
+
+1. User selects a watchlist
+2. System displays available movies
+3. User selects a movie
+4. System checks if the movie is already in the list
+5. If not, the system adds the movie to the watchlist
+6. System confirms addition to the user
+
+
+
+
