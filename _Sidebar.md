@@ -9,7 +9,6 @@
 - 1st Phase
   - [System Architecture and Design](System-Architecture-and-Design)
   - [Initial Phase & Authentication](Initial-Phase-&-Authentication)
-  - [Database](Database)
   - [Database Migrations](Database-Migrations)
 
 - 2nd Phase
