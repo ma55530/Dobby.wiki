@@ -297,82 +297,73 @@ Row Level Security (RLS) is enabled on all user-related tables to protect privat
 
 ---
 
-### 1.1 Generic Functionality
+### Generic Functionality
 
 Classes related to the core functionality (e.g., users, movies, shows, ratings, watchlists, follows):
 
 **Classes with Attributes and Methods:**
 
-- **Profile**
-  - **Attributes:** id, username, email, age, avatar_url, bio, theme
-  - **Methods:** getProfile() (public), updateProfile() (public)
+- **User**
+  - **Attributes:** id, username, email, created_at, updated_at
+  - **Methods:** getWatchlist() (public), getRatings() (public)
 - **Movie**
-  - **Attributes:** id, tmdb_id, title, genre, poster_url, release_date, rating_average
-  - **Methods:** fetchMovieData() (public)
+  - **Attributes:** id, title, overview, poster_path, release_date, vote_average
+  - **Methods:** getMovieDetails(id) (public), getMovieReviews(id) (public)
 - **Show**
-  - **Attributes:** id, tmdb_id, title, genre, poster_url, first_air_date, rating_average
-  - **Methods:** fetchShowData() (public)
+  - **Attributes:** id, title, poster_path, release_date, vote_average, overview
+  - **Methods:** getShowDetails() (public)
 - **Rating**
-  - **Attributes:** id, user_id, movie_id, show_id, rating, review
-  - **Methods:** addRating() (public), updateRating() (public)
+  - **Attributes:** id, user_id, movie_id, show_id, rating, created_at
+  - **Methods:** addRating(userId, movieId, rating) (public), updateRating(ratingId, rating) (public)
 - **Watchlist**
-  - **Attributes:** id, user_id, name
-  - **Methods:** createWatchlist() (public), deleteWatchlist() (public)
-- **WatchlistItem**
-  - **Attributes:** id, watchlist_id, movie_id, show_id, added_at
-  - **Methods:** addItem() (public), removeItem() (public)
+  - **Attributes:** id, user_id, movie_id, show_id, type, added_at
+  - **Methods:** createWatchlist() (public), addToWatchlist(userId, movieId) (public)
 - **Follow**
   - **Attributes:** follower_id, following_id, followed_at
   - **Methods:** followUser() (public), unfollowUser() (public)
 
-**Relationships:**
+**Relationships for core functionalities:**
 
-- `Profile` 1 --- * `Rating`
-- `Profile` 1 --- * `Watchlist`
-- `Watchlist` 1 --- * `WatchlistItem`
+- `User` 1 --- * `Rating`
 - `Movie` 1 --- * `Rating`
 - `Show` 1 --- * `Rating`
-- `Profile` * --- * `Profile` (`Follow`)
+- `User` 1 --- * `Watchlist`
+- `Watchlist` * --- * `Movie`
+- `Watchlist` * --- * `Show`
+- `User` * --- * `User` (`Follow`)
 
 
 ---
 
-## 2. Dynamic Behavior of the Application
+### Fronted Architecture (Pages layer)
 
-### 2.1 UML State Diagram
+This diagram models the presentation layer of the application. It includes classes representing pages, UI components, and navigation flows. The focus is on how the user interacts with the system, and how data from backend services is consumed and displayed. This layer communicates with the API layer to fetch and update information like movies, shows, ratings, and watchlists.
 
-**Selected Object:** `Rating`
-
-**States:**
-
-- Created
-- Published
-- Updated
-- Deleted
-
-**Events and Transitions:**
-
-- **Created → Published:** user submits a rating
-- **Published → Updated:** user edits rating or review
-- **Updated → Deleted:** user deletes rating
-- **Published → Deleted:** user deletes rating without updates
-
-> This diagram illustrates how user ratings evolve over time, and how the system tracks their state.
+<img width="1816" height=auto alt="frontendArchitecture" src="https://github.com/user-attachments/assets/f1e16682-f000-4adc-a581-e8a3d45db70e" />
 
 ---
 
-### 2.2 UML Activity Diagram
+### API & Services layer
 
-**Process:** Adding a Movie to a Watchlist
+This diagram represents the backend services and business logic. It shows classes responsible for handling requests, processing data, and interacting with the database. The layer abstracts the internal workings of the system from the frontend, exposing services like fetching movie/show details, submitting ratings, managing watchlists, and handling user follow relationships.
 
-**Activities:**
+<img width="2286" height=auto alt="APIArchitecture" src="https://github.com/user-attachments/assets/84d4e415-e8bf-4ad1-8db6-de4b3abaae73" />
 
-1. User selects a watchlist
-2. System displays available movies
-3. User selects a movie
-4. System checks if the movie is already in the list
-5. If not, the system adds the movie to the watchlist
-6. System confirms addition to the user
+---
+
+### ML Reccomendation System & Integration Flow
+
+This diagram illustrates the machine learning recommendation engine and its integration with the system. It includes classes responsible for data processing, feature extraction, model prediction, and generating personalized recommendations. Relationships with other layers, like API and Data Models, are shown to highlight how recommendations are retrieved and served to users.
+
+<img width="2600" height=auto alt="dobbySenseArchitecture" src="https://github.com/user-attachments/assets/f9b11fbc-35f3-4595-bf64-76bd5d1f0b4e" />
+
+---
+
+### Data Models & Type System
+
+This diagram focuses on core entities and their relationships. It captures attributes, methods, and associations, representing the structure of the underlying database and type system. This layer ensures data integrity and supports both the frontend and backend operations.
+
+<img width="3146" height=auto alt="dataArchitecture" src="https://github.com/user-attachments/assets/ab290827-73d6-4f87-816c-de2058c45ec5" />
 
 
 
