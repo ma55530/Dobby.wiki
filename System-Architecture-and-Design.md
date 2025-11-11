@@ -167,7 +167,9 @@ The database is normalized and designed to support user management, movie and sh
 The entity–relationship model defines seven main entities: `profiles`, `movies`, `shows`, `ratings`, `watchlists`, `watchlist_items`, and `follows`.
 
 **ER Diagram:**  
-*(Insert your ER diagram image here)*
+<div align="center">
+  <img width="905" height=auto alt="er-model" src="https://github.com/user-attachments/assets/a5f6a63d-d517-4328-8f1a-f9bf93698261" />
+</div>
 
 ---
 
