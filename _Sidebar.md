@@ -18,6 +18,7 @@
 - 3rd Phase
   - [Documentation Change Log](Documentation-Change-Log)
   - [Meeting records](Meeting-records)
+  - [Activity Table](Activity-Table)
 
 - 4th Phase
   - [Installation](Installation)
