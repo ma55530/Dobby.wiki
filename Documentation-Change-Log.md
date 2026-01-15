@@ -1,4 +1,4 @@
-# A. Documentation Change Log
+# Documentation Change Log
 
 | Rev. | Description of change/addition | Authors      | Date       |
 |------|-------------------------------|---------------|------------|
