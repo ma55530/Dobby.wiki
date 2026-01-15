@@ -1,26 +1,26 @@
 # Wiki Navigation
 
-- Getting Started
+- **Project Management**
   - [Project Description](Project-Description)
+  - [Meeting records](Meeting-records)
+  - [Activity Table](Activity-Table)
+  - [Documentation Change Log](Documentation-Change-Log)
+
+- **Requirements**
   - [Requirements analysis](Requirements-analysis) 
   - [System Requirements Specification](System-Requirements-Specification)
   - [Routes & Functionality](Routes-&-Functionality)
 
-- 1st Phase
+- **System Architecture**
   - [System Architecture and Design](System-Architecture-and-Design)
-  - [Initial Phase & Authentication](Initial-Phase-&-Authentication)
   - [Database](Database)
   - [Database Migrations](Database-Migrations)
+  - [Initial Phase & Authentication](Initial-Phase-&-Authentication)
 
-- 2nd Phase
+- **Recommendation Engine**
   - [DobbySense](DobbySense)
   - [For You — Recommendations](https://github.com/ma55530/Dobby/wiki/For-You-%E2%80%94-Recommendations)
 
-- 3rd Phase
-  - [Documentation Change Log](Documentation-Change-Log)
-  - [Meeting records](Meeting-records)
-  - [Activity Table](Activity-Table)
-
-- 4th Phase
+- **Operations**
   - [Installation](Installation)
   - [Deployment](Deployment)
