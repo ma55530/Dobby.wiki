@@ -13,6 +13,6 @@ This part should list the steps required to install all necessary components:
 Example:
 
 ```bash
-[git clone https://github.com/Projekt/example.git](https://github.com/ma55530/Dobby.git)
+git clone https://github.com/ma55530/Dobby.git
 cd dobby-next.js
 ```
