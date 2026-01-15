@@ -16,5 +16,5 @@
   - [For You — Recommendations](https://github.com/ma55530/Dobby/wiki/For-You-%E2%80%94-Recommendations)
 
 - 3rd Phase
-  - [Documentation Change Log][Documentation-Change-Log]
-  - [Meeting records][Meeting-records]
+  - [Documentation Change Log](Documentation-Change-Log)
+  - [Meeting records](Meeting-records)
