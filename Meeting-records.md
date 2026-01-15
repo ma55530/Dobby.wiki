@@ -1,4 +1,4 @@
-**Meeting Records**
+# Meeting Records
 
 | Date | Attendees | Conclusion |
 | ----- | ----- | ----- |
