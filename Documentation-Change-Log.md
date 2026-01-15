@@ -1,6 +1,12 @@
 # Documentation Change Log
 
-| Rev. | Description of change/addition | Authors      | Date       |
+| Rev. | Description of change/addition | Authors | Date |
 |------|-------------------------------|---------------|------------|
-| 0.1  | Created template              | Member Name   | 30.10.2023 |
-| 0.2  |                               |               |            |
+| 0.1  | Initial phase wiki page & Home page setup | Luka Volarević | 11.10.2025 |
+| 0.2  | Initial setup of Shadcn, Supabase and Auth | Luka Volarević  | 12.10.2025 |
+| 0.3  | Routes overview, Home update, Auth initialization, Sidebar & Footer creation | Matija Akrap, Luka Volarević  | 13.10.2025 |
+| 0.4  | Database wiki initialization and documentation | Luka Volarević  | 17.10.2025 |
+| 0.5  | Created Requirements analysis documentation | Fran Kramberger | 22.10.2025 |
+| 0.6  | Updated Sidebar and Requirements analysis | Matija Akrap | 23.10.2025 |
+| 0.7  | Created System Requirements Specification (SRS) | Fran Kramberger | 28.10.2025 |
+| 0.8  | Added DobbySense wiki, Updated Routes & Functionality, SRS updates | Matija Akrap, Jurica Šlibar, Fran Kramberger | 29.10.2025 |
