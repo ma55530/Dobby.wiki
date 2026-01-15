@@ -20,4 +20,4 @@
   - [Meeting records](Meeting-records)
 
 - 4th Phase
-  - [Deployment](Deployment)
+  - [Installation](Installation)
