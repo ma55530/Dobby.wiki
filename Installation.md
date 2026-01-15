@@ -83,7 +83,7 @@ npm run lint
 
 ## 2. Recommendation Engine (`dobbySense`)
 
-The `dobbySense` folder contains the Machine Learning model for movie recommendations.
+The `dobbySense` folder contains the Machine Learning model for movie recommendations. We recommend running it in Google Colab as it is very compute intensive.
 
 ### Setup (Python)
 
@@ -92,7 +92,7 @@ The `dobbySense` folder contains the Machine Learning model for movie recommenda
     cd dobbySense
     ```
 
-2.  (Recommended) Create and activate a virtual environment:
+2.  Create and activate a virtual environment:
     ```bash
     python -m venv venv
     source venv/bin/activate  # On Windows: venv\Scripts\activate
@@ -114,12 +114,11 @@ Refer to the `dobbySense/README.md` for detailed Docker instructions. Typically,
 ```bash
 docker build -t dobby-recommender .
 ```
-
 ---
 
 ## 3. Database (Supabase)
 
-The `supabase` folder contains database migrations and configuration.
+The `supabase` folder contains database migrations and configuration. We suggest using the supabase dashboard.
 
 ### Deployment
 
@@ -129,16 +128,6 @@ If you are using a hosted Supabase project, you can link it and push migrations:
 supabase link --project-ref your-project-ref
 supabase db push
 ```
-
-### Local Development
-
-To run Supabase locally (requires Docker):
-
-```bash
-supabase start
-```
-
-This will spin up a local Postgres database, Authentication server, and other Supabase services.
 
 ---
 
