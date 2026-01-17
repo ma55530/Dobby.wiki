@@ -14,3 +14,4 @@
 | 12.1.2025. | Matija Akrap, Jurica Šlibar, David Grabovac | Implementing and discussing DobbySense pipeline and features | 
 | 14.1.2025. | Matija Akrap, Jurica Šlibar, Fran Kramberger, Luka Volarević, Helena Floreani, Nora Milolović, David Grabovac | Presentation of alpha version of the app | 
 | 15.1.2025. | Matija Akrap, Jurica Šlibar, Fran Kramberger, Luka Volarević, Helena Floreani, Nora Milolović, David Grabovac | Mandatory meeting for discussing final progress and tasks | 
+| 16.1.2025. |Fran Kramberger, Helena Floreani, Nora Milolović | Reviewed frontend progress and discussed the remaining tasks. | 
