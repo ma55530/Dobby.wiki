@@ -1,37 +1,36 @@
-# Activity Table
-
-| Activity | Person | Hours |
-|:---|:---|:---:|
-| **Project Management** | | |
-| **Requirements Analysis** | | |
-| Project Description | | |
-| Functional Requirements | | |
-| Non-functional Requirements | | |
-| **System Design & Diagrams** | | |
-| Architecture Design | | |
-| Database Design (ER Diagram) | | |
-| Class Diagrams | | |
-| Sequence Diagrams | | |
-| State/Activity Diagrams | | |
-| Component/Deployment Diagrams | | |
-| **Frontend Development (Next.js)** | | |
-| Initial Setup & Configuration | | |
-| UI Components (Shadcn/Tailwind) | | |
-| Pages Implementation (Home, Movies, Shows) | | |
-| User Profile & Settings | | |
-| Messaging/Chat Interface | | |
-| **Backend Development** | | |
-| API Routes Implementation | | |
-| Database Migration & SQL (Supabase) | | |
-| Authentication & Security | | |
-| **Recommendation Engine (dobbySense)** | | |
-| Model Development (Matrix Factorization) | | |
-| Python API & Integration | | |
-| Docker Containerization | | |
-| **Testing & Deployment** | | |
-| Software Testing | | |
-| Deployment (Vercel/Cloud) | | |
-| Setup Instructions & Documentation | | |
-| **General** | | |
-| Meeting Records | | |
-| Presentation Preparation | | |
+| Activity                                    | Matija Akrap  | Helena Floreani | David Grabovac | Fran Kramberger | Nora Milolović | Jurica Šlibar | Luka Volarević |
+|----------------------------------------------|--------------|---------------|--------------|---------------|--------------|--------------|---------------|
+| Project management                          |    28h       |               |              |               |              |              |               |
+| Project task description                    |      2h      |               |              |               |              |              |               |
+| Functional requirements                     |     1h       |               |              |               |              |              |               |
+| Description of use cases                    |              |               |              |               |              |              |               |
+| Use case diagrams                           |              |               |              |               |              |              |               |
+| Sequence diagrams                           |              |               |              |               |              |              |               |
+| Description of other requirements           |      3h      |               |              |               |              |              |               |
+| Stakeholders                                |              |               |              |               |              |              |               |
+| System architecture and design              |        4h    |               |              |               |              |              |               |
+| Database                                    |              |               |              |               |              |              |               |
+| Class diagram                               |              |               |              |               |              |              |               |
+| State diagram                               |              |               |              |               |              |              |               |
+| Activity diagram                            |              |               |              |               |              |              |               |
+| Component diagram                           |              |               |              |               |              |              |               |
+| Adoption of technologies and tools          |              |               |              |               |              |              |               |
+| Used technologies and tools                 |              |               |              |               |              |              |               |
+| Solution testing                            |              |               |              |               |              |              |               |
+| Deployment diagram                          |              |               |              |               |              |              |               |
+| Deployment instructions                     |              |               |              |               |              |              |               |
+| Meeting log                                 |       1h     |               |              |               |              |              |               |
+| Conclusion and future work                  |              |               |              |               |              |              |               |
+| Key challenges and solutions                |              |               |              |               |              |              |               |
+| References                                  |              |               |              |               |              |              |               |
+| Database creation                           |              |               |              |               |              |              |               |
+| Database connection                         |              |               |              |               |              |              |               |
+| Presentation creation                       |       3h     |               |              |               |              |              |               |
+| Application design                          |      6h      |               |              |               |              |              |               |
+| Front end                                   |      4h      |               |              |               |              |              |               |
+| Back end                                    |       20h    |               |              |               |              |              |               |
+| Web app deployment                          |       2h     |               |              |               |              |              |               |
+| README update                               |      2h      |               |              |               |              |              |               |
+| Wiki editing                                |       3h     |               |              |               |              |              |               |
+| Documentation change log                    |      1h      |               |              |               |              |              |               |
+| DobbySense                                  |      14h     |               |              |               |              |              |               |
