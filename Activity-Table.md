@@ -19,15 +19,15 @@
 | Solution testing                            |              |               |              |               |              |              |               |
 | Deployment diagram                          |              |               |              |               |              |              |               |
 | Deployment instructions                     |              |               |              |               |              |              |               |
-| Meeting log                                 |       1h     |               |              |               |              |              |               |
+| Meeting log                                 |       1h     |               |              |               |    1h        |              |               |
 | Conclusion and future work                  |              |               |              |               |              |              |               |
 | Key challenges and solutions                |              |               |              |               |              |              |               |
 | References                                  |              |               |              |               |              |              |               |
 | Database creation                           |              |               |              |               |              |              |               |
 | Database connection                         |              |               |              |               |              |              |               |
 | Presentation creation                       |       3h     |               |              |               |              |              |               |
-| Application design                          |      6h      |               |              |               |              |              |               |
-| Front end                                   |      4h      |               |              |               |              |              |               |
+| Application design                          |      6h      |               |              |               |  35h         |              |               |
+| Front end                                   |      4h      |               |              |               |  50h         |              |               |
 | Back end                                    |       20h    |               |              |               |              |              |               |
 | Web app deployment                          |       2h     |               |              |               |              |              |               |
 | README update                               |      2h      |               |              |               |              |              |               |
