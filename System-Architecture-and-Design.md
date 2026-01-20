@@ -150,7 +150,7 @@ Within the FastAPI microservice, the **Model–View–Controller (MVC)** pattern
 
 ### High-Level Architecture Diagram 
 
-![dobby architecture](https://github.com/user-attachments/assets/4b99e438-a576-4ca5-93a9-2eec58211e74)
+![Dobby Architecture](assets/Dobby-Architecture-Scheme.png)
 
 
 
