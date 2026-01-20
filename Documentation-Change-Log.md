@@ -10,5 +10,6 @@
 | 0.6  | Updated Sidebar and Requirements analysis | Matija Akrap | 23.10.2025 |
 | 0.7  | Created System Requirements Specification (SRS) | Fran Kramberger | 28.10.2025 |
 | 0.8  | Added DobbySense wiki, Updated Routes & Functionality, SRS updates | Matija Akrap, Jurica Šlibar, Fran Kramberger | 29.10.2025 |
-| 0.9  | Added Documentation change log, Meeting records and Installation & Deployment | Matija Akrap | 15.1.2025 |
-| 1.0  | Added the initial version of the activity table, reorganized the footer and changed the home page | Matija Akrap | 15.1.2025 
+| 0.9  | Added Documentation change log, Meeting records and Installation & Deployment | Matija Akrap | 15.1.2026 |
+| 1.0  | Added the initial version of the activity table, reorganized the footer and changed the home page | Matija Akrap | 15.1.2026 
+| 1.1  | Added the Dynamic Behavior of the Application and UML Activity Diagram | Nora Milolović | 20.1.2026 
