@@ -8,7 +8,7 @@
 | Sequence diagrams                           |              |               |              |               |              |              |               |
 | Description of other requirements           |      3h      |               |              |               |              |              |               |
 | Stakeholders                                |              |               |              |               |              |              |               |
-| System architecture and design              |        4h    |               |              |               |              |              |               |
+| System architecture and design              |        7h    |               |              |               |              |              |               |
 | Database                                    |              |               |              |               |              |              |               |
 | Class diagram                               |              |               |              |               |              |              |               |
 | State diagram                               |              |               |              |               |              |              |               |
@@ -26,7 +26,7 @@
 | Database creation                           |              |               |              |               |              |              |               |
 | Database connection                         |              |               |              |               |              |              |               |
 | Presentation creation                       |       3h     |               |              |               |              |              |               |
-| Application design                          |      6h      |               |              |               |  35h         |              |               |
+| Application design                          |      3h      |               |              |               |  35h         |              |               |
 | Front end                                   |      4h      |               |              |               |  50h         |              |               |
 | Back end                                    |       20h    |               |              |               |              |              |               |
 | Web app deployment                          |       2h     |               |              |               |              |              |               |
