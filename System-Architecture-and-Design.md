@@ -380,6 +380,8 @@ Understanding state changes is essential for the proper functioning of the appli
 
 UML state diagrams are necessary for understanding the dynamic behavior of the system. They clearly show the changes in the states of objects over time, depending on events and conditions.
 
+![StateDiagram](https://github.com/ma55530/Dobby/blob/add_assets/assets/uml_state_diagram.png)
+
 ## UML Activity Diagrams
 
 Activity diagrams depict the flow of execution of a particular process. In addition to understanding the flow of data within the application, they are used for business process analysis.
