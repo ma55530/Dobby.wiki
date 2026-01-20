@@ -26,8 +26,8 @@
 | Database creation                           |              |               |              |               |              |              |               |
 | Database connection                         |              |               |              |               |              |              |               |
 | Presentation creation                       |       3h     |               |              |               |              |              |               |
-| Application design                          |      3h      |               |              |               |  35h         |              |               |
-| Front end                                   |      4h      |               |              |               |  50h         |              |               |
+| Application design                          |      3h      |        36h       |              |               |  35h         |              |               |
+| Front end                                   |      4h      |      48h         |              |               |  50h         |              |               |
 | Back end                                    |       20h    |               |              |               |              |              |               |
 | Web app deployment                          |       2h     |               |              |               |              |              |               |
 | README update                               |      2h      |               |              |               |              |              |               |
