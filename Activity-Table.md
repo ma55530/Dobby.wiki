@@ -12,7 +12,7 @@
 | Database                                    |              |               |              |               |              |              |               |
 | Class diagram                               |              |               |              |               |              |              |               |
 | State diagram                               |              |               |              |               |              |              |               |
-| Activity diagram                            |              |               |              |               |              |              |               |
+| Activity diagram                            |              |               |              |               | 4h           |              |               |
 | Component diagram                           |              |               |              |               |              |              |               |
 | Adoption of technologies and tools          |              |               |              |               |              |              |               |
 | Used technologies and tools                 |              |               |              |               |              |              |               |
