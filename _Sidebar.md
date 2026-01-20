@@ -17,7 +17,7 @@
   - [Database](Database)
   - [Database Migrations](Database-Migrations)
   - [Initial Phase & Authentication](Initial-Phase-&-Authentication)
-  - [Dynamic Behavior of the Application](Dynamic-Behavior-of-the-Application]
+  - [Dynamic Behavior of the Application](Dynamic-Behavior-of-the-Application)
 
 - **Recommendation Engine**
   - [DobbySense](DobbySense)
