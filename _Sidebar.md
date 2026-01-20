@@ -13,6 +13,7 @@
 
 - **System Architecture**
   - [System Architecture and Design](System-Architecture-and-Design)
+  - [Component and Deployment Architecture](Component-and-Deployment-Architecture)
   - [Database](Database)
   - [Database Migrations](Database-Migrations)
   - [Initial Phase & Authentication](Initial-Phase-&-Authentication)
