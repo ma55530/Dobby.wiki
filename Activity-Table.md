@@ -17,9 +17,9 @@
 | Adoption of technologies and tools |              |                 | 8h             |                 |                | 2h            |                |
 | Used technologies and tools        |              |                 |                |                 |                |               |                |
 | Solution testing                   |              |                 |                |                 |                | 4h            |                |
-| Deployment diagram                 |              |                 |                |                 |                |               |                |
+| Deployment diagram                 |              |    2h             |                |                 |                |               |                |
 | Deployment instructions            |              |                 |                |                 |                | 2h            |                |
-| Meeting log                        | 1h           |                 |                |                 | 1h             |               |                |
+| Meeting log                        | 1h           |        1h         |                |                 | 1h             |               |                |
 | Conclusion and future work         |              |                 |                |                 |                |               |                |
 | Key challenges and solutions       |              |                 |                |                 |                | 2h            |                |
 | References                         |              |                 |                |                 |                |               |                |
