@@ -68,11 +68,11 @@ This diagram shows user authentication and account management features. Users ca
 
 ### 2.2 Media Discovery 
 <p align="center">  
-<img width="425" height="502" alt="UC0405usecase" src="https://github.com/user-attachments/assets/234e6f0a-6387-40d1-b24a-c00e45291a36" />
+<img width="398" height="379" alt="UC0405usecase" src="https://github.com/user-attachments/assets/d0075214-a0e3-4c99-b721-1d8015ff3522" />
 </p>
 
 **Description:**  
-Illustrates media browsing, searching, filtering, viewing details, managing favorites and watchlists, and submitting ratings or reviews. Shows integration with TMDB API and Supabase for data persistence.
+Illustrates media browsing, searching, viewing details, managing favorites and watchlists, and submitting ratings or reviews. Shows integration with TMDB API and Supabase for data persistence.
 
 ---
 
@@ -186,27 +186,7 @@ Focuses on social interactions and personalized recommendations. Users can follo
 
 ---
 
-<h3>UC-05 – Advanced Search and Filtering</h3>
-
-**Main Actor:** User  
-**Goal:** To refine media search results using advanced filters.  
-**Participants:** User, TMDB API  
-**Precondition:** User has opened the search interface.  
-
-**Main Flow:**
-
-1. The user applies one or more filters (genre, rating, year). (*F-006*)
-2. The system queries TMDB API using selected parameters.  
-3. Filtered results are displayed dynamically.  
-
-**Alternative Scenarios:**
-
-* API rate limit reached → system retries or shows cached results.  
-* No matches → system displays “No results found.”  
-
----
-
-<h3>UC-06 – Manage Favorites and Watchlist</h3>
+<h3>UC-05 – Manage Favorites and Watchlist</h3>
 
 **Main Actor:** User  
 **Goal:** To add or remove media items from favorites or watchlist.  
@@ -228,7 +208,7 @@ Focuses on social interactions and personalized recommendations. Users can follo
 
 ---
 
-<h3>UC-07 – Rate and Review Media</h3>
+<h3>UC-06 – Rate and Review Media</h3>
 
 **Main Actor:** User  
 **Goal:** To submit a rating and optional review for a selected movie or show.  
@@ -250,7 +230,7 @@ Focuses on social interactions and personalized recommendations. Users can follo
 
 ---
 
-<h3>UC-08 – Create and Share Custom Lists</h3>
+<h3>UC-07 – Create and Share Custom Lists</h3>
 
 **Main Actor:** User  
 **Goal:** To create personalized lists and share them with others.  
@@ -272,7 +252,7 @@ Focuses on social interactions and personalized recommendations. Users can follo
 
 ---
 
-<h3>UC-09 – Send Recommendations and Messages</h3>
+<h3>UC-08 – Send Recommendations and Messages</h3>
 
 **Main Actor:** User  
 **Goal:** To send a recommendation or message to another user.  
@@ -293,7 +273,7 @@ Focuses on social interactions and personalized recommendations. Users can follo
 
 ---
 
-<h3>UC-10 – Follow Users and View Activity Feed</h3>
+<h3>UC-09 – Follow Users and View Activity Feed</h3>
 
 **Main Actor:** User  
 **Goal:** To follow other users and view their activity feed.  
@@ -314,7 +294,7 @@ Focuses on social interactions and personalized recommendations. Users can follo
 
 ---
 
-<h3>UC-11 – Generate Personalized Recommendations</h3>
+<h3>UC-10 – Generate Personalized Recommendations</h3>
 
 **Main Actor:** User  
 **Goal:** To receive personalized movie and TV show recommendations.  
@@ -336,7 +316,7 @@ Focuses on social interactions and personalized recommendations. Users can follo
 
 ---
 
-<h3>UC-12 – Notifications</h3>
+<h3>UC-11 – Notifications</h3>
 
 **Main Actor:** User  
 **Goal:** To receive real-time updates about relevant events (messages, followers, reactions).  
@@ -357,7 +337,7 @@ Focuses on social interactions and personalized recommendations. Users can follo
 
 ---
 
-<h3>UC-13 – Admin Moderation</h3>
+<h3>UC-12 – Admin Moderation</h3>
 
 **Main Actor:** Administrator  
 **Goal:** To manage users, content, and reports.  
@@ -393,11 +373,11 @@ Shows the interaction between the User, Google OAuth, and Supabase during the re
 
 ### 4.2 Browse and Search Media
 <p align="center">  
-<img width="559" height="455" alt="UC04sequence" src="https://github.com/user-attachments/assets/5c754632-69ac-456e-b127-5c0c624979e2" />
+<img width="554" height="455" alt="UC04sequence2" src="https://github.com/user-attachments/assets/ceb542af-df0c-4a90-8335-aad372ecfd4c" />
 </p>
 
 **Description:**  
-Illustrates how the User interacts with the Dobby Web App and the TMDB API to browse or search for media. Includes fetching metadata, applying filters, and displaying search results.
+Illustrates how the User interacts with the Dobby Web App and the TMDB API to browse or search for media. Includes fetching metadata and displaying search results.
 
 ---
 
@@ -429,15 +409,14 @@ Shows the interaction between the User, Supabase, and the DobbySense Engine to g
 | UC-02       | Account Access Issues (Google OAuth)     | F-002                          |
 | UC-03       | Edit User Profile                         | F-003                          |
 | UC-04       | Browse and Search Media                   | F-004, F-005                   |
-| UC-05       | Advanced Search and Filtering             | F-006                          |
-| UC-06       | Manage Favorites and Watchlist            | F-007                          |
-| UC-07       | Rate and Review Media                     | F-009                          |
-| UC-08       | Create and Share Custom Lists             | F-010                          |
-| UC-09       | Send Recommendations and Messages         | F-012                          |
-| UC-10       | Follow Users and View Activity Feed       | F-011, F-013                   |
-| UC-11       | Generate Personalized Recommendations     | F-008                          |
-| UC-12       | Notifications                             | F-015                          |
-| UC-13       | Admin Moderation                           | F-016                          |
+| UC-05       | Manage Favorites and Watchlist            | F-007                          |
+| UC-06       | Rate and Review Media                     | F-009                          |
+| UC-07       | Create and Share Custom Lists             | F-010                          |
+| UC-08       | Send Recommendations and Messages         | F-012                          |
+| UC-09       | Follow Users and View Activity Feed       | F-011, F-013                   |
+| UC-10       | Generate Personalized Recommendations     | F-008                          |
+| UC-11       | Notifications                             | F-015                          |
+| UC-12       | Admin Moderation                           | F-016                          |
 
 </body>
 </html>
