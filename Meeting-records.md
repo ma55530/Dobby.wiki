@@ -3,6 +3,7 @@
 | Date | Attendees | Conclusion |
 | ----- | ----- | ----- |
 | 8.10.2025. | Matija Akrap, Jurica Šlibar, Fran Kramberger, Luka Volarević, Helena Floreani, Nora Milolović, David Grabovac | First meeting and first mandatory laboratory exercise; discussion about our own topic |
+| 21.10.2025  | Nora Milolović, Helena Floreani | Discussed frontend architecture and UI design, defined overall visual style, and agreed on task distribution and responsibilities.|
 | 23.10.2025. | Matija Akrap, Jurica Šlibar, Fran Kramberger, Nora Milolović, David Grabovac | Second mandatory laboratory exercise; progress review and defining details |
 | 30.10.2025. | Matija Akrap, Jurica Šlibar, David Grabovac | Creating pipeline for dobbySense and nextJS app |
 | 5.11.2025. | Matija Akrap, Jurica Šlibar, Fran Kramberger, Helena Floreani, Nora Milolović, David Grabovac | Agreement on future project work and defining details |
