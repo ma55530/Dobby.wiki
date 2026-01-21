@@ -38,4 +38,4 @@ The project demonstrates strong potential for further development. Future work w
 * preparing the system for a larger user base
 
 ## **Not implemented**
-- We implemented everything we planned
+We implemented everything we planned
