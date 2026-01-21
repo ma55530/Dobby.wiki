@@ -8,13 +8,13 @@
 | Sequence diagrams                  |              |                 |                | 3h              |                |               |                |
 | Description of other requirements  | 3h           |                 |                | 2h              |                |               |                |
 | Stakeholders                       |              |                 |                |                 |                |               |                |
-| System architecture and design     | 7h           |                 |                |                 |                | 8h            |                |
-| Database                           |              |                 |                |                 |                | 6h            |                |
-| Class diagram                      |              |                 |                |                 |                |               |                |
+| System architecture and design     | 7h           |                 | 7h             |                 |                | 8h            |                |
+| Database                           |              |                 | 5h             |                 |                | 6h            |                |
+| Class diagram                      |              |                 | 3h             |                 |                |               |                |
 | State diagram                      |              |                 |                | 1h              |                |               |                |
-| Activity diagram                   |              |                 |                |                 |        4h        |             |                |
-| Component diagram                  |              |                 |                |                 |                |               |                |
-| Adoption of technologies and tools |              |                 |                |                 |                | 2h            |                |
+| Activity diagram                   |              |                 |                |                 |        4h      |               |                |
+| Component diagram                  |              |                 | 2h             |                 |                |               |                |
+| Adoption of technologies and tools |              |                 | 8h             |                 |                | 2h            |                |
 | Used technologies and tools        |              |                 |                |                 |                |               |                |
 | Solution testing                   |              |                 |                |                 |                | 4h            |                |
 | Deployment diagram                 |              |                 |                |                 |                |               |                |
@@ -23,14 +23,14 @@
 | Conclusion and future work         |              |                 |                |                 |                |               |                |
 | Key challenges and solutions       |              |                 |                |                 |                | 2h            |                |
 | References                         |              |                 |                |                 |                |               |                |
-| Database creation                  |              |                 |                |                 |                |               |                |
-| Database connection                |              |                 |                |                 |                |               |                |
+| Database creation                  |              |                 | 2h             |                 |                |               |                |
+| Database connection                |              |                 | 2h             |                 |                |               |                |
 | Presentation creation              | 3h           |                 |                |                 |                |               |                |
 | Application design                 | 3h           | 36h             |                | 30h             | 35h            |               |                |
-| Front end                          | 4h           | 48h             |                | 35h             | 50h            | 3h            |                |
-| Back end                           | 20h          |                 |                | 3h              |                | 14h           |                |
+| Front end                          | 4h           | 48h             | 2h             | 35h             | 50h            | 3h            |                |
+| Back end                           | 20h          |                 | 40h            | 3h              |                | 14h           |                |
 | Web app deployment                 | 2h           |                 |                |                 |                |               |                |
 | README update                      | 2h           |                 |                |                 |                | 1h            |                |
-| Wiki editing                       | 3h           |                 |                | 5h              |                | 2h            |                |
+| Wiki editing                       | 3h           |                 | 5h             | 5h              |                | 2h            |                |
 | Documentation change log           | 1h           |                 |                |                 |                |               |                |
 | DobbySense                         | 14h          |                 |                |                 |                | 30h           |                |
