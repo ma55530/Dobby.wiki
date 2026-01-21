@@ -4,4 +4,4 @@
 
 ## Deployment Diagram
 
-//TODO Luka
+<img width="1202" height="561" alt="deployment_diagram" src="https://github.com/user-attachments/assets/b05374a4-660d-4a38-ba06-5f5e5a7ec3b5" />
