@@ -13,3 +13,4 @@
 | 0.9  | Added Documentation change log, Meeting records and Installation & Deployment | Matija Akrap | 15.1.2026 |
 | 1.0  | Added the initial version of the activity table, reorganized the footer and changed the home page | Matija Akrap | 15.1.2026 
 | 1.1  | Added the Dynamic Behavior of the Application and UML Activity Diagram | Nora Milolović | 20.1.2026 
+| 1.2  | Added the UML Component Diagram | David Grabovac | 20.1.2026 
