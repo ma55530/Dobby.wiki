@@ -20,7 +20,7 @@
 | Deployment diagram                 |              |    2h             |                |                 |                |               |                |
 | Deployment instructions            |              |                 |                |                 |                | 2h            |                |
 | Meeting log                        | 1h           |        1h         |                |                 | 1h             |               |                |
-| Conclusion and future work         |              |                 |                |                 |                |               |                |
+| Conclusion and future work         |              |       2h          |                |                 |                |               |                |
 | Key challenges and solutions       |              |                 |                |                 |                | 2h            |                |
 | References                         |              |                 |                |                 |                |               |                |
 | Database creation                  |              |                 | 2h             |                 |                |               |                |
