@@ -33,6 +33,9 @@ This Wiki serves as the central documentation hub for the project, covering ever
 *   **[Installation](Installation)**: Guide to setting up the project locally.
 *   **[Deployment](Deployment)**: Instructions for deploying to Vercel and cloud platforms.
 
+### 6. Project development review
+*   **[Conclucsion and review](Project-Development-Review)**: Reflection on the project development process, challenges encountered, knowledge gained, and future improvement possibilities.
+
 ---
 
 ## Team: Progi i žohari
