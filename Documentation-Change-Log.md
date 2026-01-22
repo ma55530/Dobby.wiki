@@ -16,3 +16,4 @@
 | 1.2  | Added the UML Component Diagram | David Grabovac | 20.1.2026 
 | 1.3  | Added the UML Deployment Diagram | Helena Floreani | 20.1.2026 
 | 1.4  | Added final conclusion and project review documentation | Helena Floreani | 20.1.2026
+| 1.5. | Updated DobbySense and ForYou wiki, updated DB wiki | Matija Akrap, Luka Volarević | 22.1.2026
