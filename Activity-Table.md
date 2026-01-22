@@ -28,7 +28,7 @@
 | Presentation creation              | 3h           |                 |                |                 |                |               |                |
 | Application design                 | 3h           | 36h             |                | 30h             | 35h            |               |    20h            |
 | Front end                          | 4h           | 48h             | 2h             | 35h             | 50h            | 3h            |     2h           |
-| Back end                           | 20h          |                 | 40h            | 3h              |                | 14h           |       2h         |
+| Back end                           | 20h          |                 | 50h            | 3h              |                | 14h           |       2h         |
 | Web app deployment                 | 2h           |                 |                |                 |                |               |                |
 | README update                      | 2h           |                 |                |                 |                | 1h            |                |
 | Wiki editing                       | 3h           |                 | 5h             | 5h              |                | 2h            |                |
