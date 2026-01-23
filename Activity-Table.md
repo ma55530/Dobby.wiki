@@ -7,22 +7,19 @@
 | Use case diagrams                  |              |                 |                | 4h              |                |               |                |
 | Sequence diagrams                  |              |                 |                | 3h              |                |               |                |
 | Description of other requirements  | 3h           |                 |                | 2h              |                |               |                |
-| Stakeholders                       |              |                 |                |                 |                |               |                |
 | System architecture and design     | 7h           |                 | 7h             |                 |                | 8h            |  5h            |
 | Database                           |              |                 | 5h             |                 |                | 6h            |  30h            |
 | Class diagram                      |              |                 | 3h             |                 |                |               |   5h           |
 | State diagram                      |              |                 |                | 1h              |                |               |  5h            |
-| Activity diagram                   |              |                 |                |                 |        4h      |               |                |
+| Activity diagram                   |  1h            |                 |                |                 |        4h      |               |                |
 | Component diagram                  |              |                 | 2h             |                 |                |               |                |
-| Adoption of technologies and tools |              |                 | 8h             |                 |                | 2h            |                |
-| Used technologies and tools        |              |                 |                |                 |                |               |                |
+| Adoption of technologies and tools |              |                 | 8h             |                 |                | 2h            |                
 | Solution testing                   |              |                 |                |                 |                | 4h            |                |
 | Deployment diagram                 |              |    1h             |                |                 |                |               |   2h            |
 | Deployment instructions            |              |                 |                |                 |                | 2h            |                |
 | Meeting log                        | 1h           |        1h         |                |                 | 1h             |               |                |
 | Conclusion and future work         |              |       2h          |                |                 |                |               |                |
-| Key challenges and solutions       |              |                 |                |                 |                | 2h            |                |
-| References                         |              |                 |                |                 |                |               |                |
+| Key challenges and solutions       | 4h             |                 |                |                 |                | 2h            |                     
 | Database creation                  |              |                 | 2h             |                 |                |               |    10h            |
 | Database connection                |              |                 | 2h             |                 |                |               |      5h          |
 | Presentation creation              | 3h           |                 |                |                 |                |               |                |
