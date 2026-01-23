@@ -34,3 +34,8 @@
 | Wiki editing                       | 3h           |                 | 5h             | 5h              |                | 2h            |                |
 | Documentation change log           | 1h           |                 |                |                 |                |               |                |
 | DobbySense                         | 14h          |                 |                |                 |                | 30h           |                |
+
+
+
+# Contributions diagrams
+<img width="1888" height="" alt="image" src="https://github.com/user-attachments/assets/9aa06d05-1f88-4d11-97ba-e517a41599d1" />
