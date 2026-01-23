@@ -17,3 +17,4 @@
 | 15.1.2026. | Matija Akrap, Jurica Šlibar, Fran Kramberger, Luka Volarević, Helena Floreani, Nora Milolović, David Grabovac | Mandatory meeting for discussing final progress and tasks | 
 | 16.1.2026. |Fran Kramberger, Helena Floreani, Nora Milolović | Reviewed frontend progress and discussed the remaining tasks. | 
 | 21.1.2026. | Matija Akrap, Helena Floreani | Reviewed final progress, resolved remaining issues, and finalized documentation and submission tasks. |
+| 23.1.2026. | Matija Akrap, Jurica Šlibar, Fran Kramberger, Luka Volarević, Helena Floreani, Nora Milolović, David Grabovac | Final meeting. |
